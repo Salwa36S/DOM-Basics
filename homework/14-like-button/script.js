@@ -12,6 +12,16 @@
 // your code
 let btn = document.getElementById('like-btn')
 let likes = document.getElementById('likes');
+let count = 10
 btn.addEventListener('click' , () =>{
-    
+    btn.classList.toggle('liked')
+     if (btn.classList.contains('liked')) {
+    count++
+    btn.textContent = 'Liked'
+  } else {
+    count--
+    btn.textContent = 'Like'
+  }
+
+  likes.textContent = count
 })
